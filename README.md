@@ -39,8 +39,8 @@ The included coach runs locally using transparent rules over your own recorded t
 
 ## Calculation notes
 - Gross P&L = (exit − entry) × quantity for Long; inverse for Short.
-- Net P&L = gross P&L − recorded costs, unless a CSV row supplies an explicit net P&L field.
-- Profit factor = gross winning P&L / absolute gross losing P&L.
+- Net P&L = gross P&L − recorded costs, unless a CSV row supplies a numeric net P&L. CSV exports preserve that override in the optional `net_pnl` column; a blank value keeps the calculated result.
+- Profit factor = sum of winning trades' net P&L / absolute sum of losing trades' net P&L.
 - Expectancy = average net P&L per recorded trade.
 - Drawdown is measured on the cumulative net P&L series from its running peak, starting at zero.
 - For options, futures, forex and leveraged products, quantity/multiplier conventions differ by broker. Enter the broker's effective quantity and prices so the calculated P&L matches the statement. Verify imports against broker records.
